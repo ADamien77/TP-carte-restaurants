@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carte des restaurants</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Recherche de restaurants en France</h1>
+  <p class="intro">✨ Trouvez facilement les meilleurs restaurants près de chez vous !
+  Notre application web vous permet de rechercher des restaurants par type de cuisine (italienne, asiatique, française, rapide, gastronomique, etc.) et par département en France. Que vous soyez amateur de burgers gourmands, passionné de saveurs exotiques ou à la recherche d’un restaurant traditionnel, vous trouverez en quelques clics l’adresse idéale.
+  <br><br>
+  Grâce à notre moteur de recherche intuitif, explorez les restaurants proches de vous et découvrez de nouvelles adresses selon vos envies. Que ce soit pour un déjeuner rapide, un dîner en amoureux ou un repas en famille, trouvez facilement le restaurant parfait selon vos goûts, localisation et budget.</p>
+  
+  <form id="searchForm">
+    <label>Type de cuisine :
+      <select id="cuisine">
+        <option value="">-- Choisir --</option>
+      </select>
+    </label>
+    <label>Code département :
+      <input type="text" id="departement" maxlength="2" placeholder="ex: 75" />
+    </label>
+    <button type="submit">Rechercher</button>
+  </form>
+  
+  <p id="message"></p>
+  <div id="map"></div>
+
+  <!-- Liste des résultats -->
+  <div id="results"></div>
+  
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
